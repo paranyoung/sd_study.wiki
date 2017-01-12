@@ -9,11 +9,13 @@ push pull
 ## BRANCH
 * 그 시점부터 새로운 가지를 생성.
 * 마스터 브런치에는 영향을 주지 않는다.
+
 ## PUBLISH
 github로 자료를 올리기
 ## UPDATE FROM TEST
 * 테스트 파일을 마스터로 올린다.
 * 반드시 마스터 안에서 해야한다.
+
 ## UPDATE FROM MASTER
 * 마스터 파일을 테스트로 올린다.
 * 반드시 테스트 안에서 해야한다.
