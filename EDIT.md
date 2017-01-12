@@ -26,7 +26,6 @@
  * 이미 깨져있는 글자를 맞춰주면 깨짐. 다시 써야함.
 5. Ctrl D : 태그를 앞뒤로 함께선택 후, 한번에 수정. 
 6. Ctrl Alt Q : 저장된 브라우저를 연다.
-
 * Atom 내에 설치파일
  * Emment
  * Open it prowser
