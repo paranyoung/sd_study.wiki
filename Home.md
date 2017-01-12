@@ -14,4 +14,4 @@ Welcome to the sd_study wiki!
 
 ## HTML
 * [[EDIT]]
-* [[명령어]]
+* [[태그 TAG]]
