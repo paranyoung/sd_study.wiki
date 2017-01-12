@@ -1,7 +1,7 @@
 ## 깃데스트 사용
 
 ## CREAT
-init
+init과 동일
 ## SYNC
 push pull
 ## REVERT
