@@ -70,4 +70,24 @@ ul>li*10
 ```
 
 ## DL
- 용어에 대한 리스트. 
+ 용어에 대한 리스트. definition list.
+* dt (definition term) : 용어에 대한 타이틀.
+* dd (definition description) : 용어에 대한 설명.
+```
+<dl>
+      <dt>라떼</dt>
+      <dd>커피에 우유를 넣은 차</dd>
+      <dd>커피에 우유를 넣은 차</dd>
+      <dd>커피에 우유를 넣은 차</dd>
+
+      <dt>라떼</dt>
+      <dd>커피에 우유를 넣은 차</dd>
+      <ol>
+        <li><h3>커피</li>
+        <li>물</h3></li>
+      </ol>
+      </li>
+      <dt>라떼</dt>
+      <dd>커피에 우유를 넣은 차</dd>
+    </dl>
+```
