@@ -11,7 +11,7 @@ Welcome to the sd_study wiki!
 * [[버전 만들기]]
 * [[원격 저장소 생성]]
 * [[불러오기]]
-* [[브랜치]]
+* [[가지치기 Branch]]
 
 ## HTML
 * [[EDIT]]
