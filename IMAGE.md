@@ -18,7 +18,8 @@
 
 ```
 <body>
-  <img src="../images/koala.jpg" alt="나무에 매달려있는 코알라." width="100%" usemap="#linkarea" />
+  <img src="../images/koala.jpg" alt="나무에 매달려있는 코알라." 
+  width="100%" usemap="#linkarea" />
   <map name="linkarea">
   <area shape="rect" coords="0,300,300,0" href="#" alt="">
   </map>
