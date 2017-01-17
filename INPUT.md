@@ -121,7 +121,8 @@
             <option>KT</option>
             <option>기타</option>
           </select> <input type="text" name="number1" id="num" ><label for="num">
-                    </label><input name="number2" type="text"id="num"><label for="num"></label></td>
+                    </label><input name="number2" type="text"id="num"><label for="num">
+                    </label></td>
         </tr>
         <tr>
           <th><label for="ho">취미</label></th>
@@ -138,7 +139,8 @@
         <tr>
         <td colspan="2">
         <p><br />
-        <input type="submit" name="" value="완료"> <input type="submit" name="" value="다시입력"></p>
+        <input type="submit" name="" value="완료"> 
+        <input type="submit" name="" value="다시입력"></p>
         </td>
         </tr>
       </tbody>
