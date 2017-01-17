@@ -30,3 +30,5 @@ ul>li*10
 ## [[INPUT]]
 
 ## [[LINK]]
+
+## [[IMAGE]]
