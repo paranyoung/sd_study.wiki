@@ -34,3 +34,5 @@ ul>li*10
 ## [[IMAGE]]
 
 ## [[기호 태그]]
+
+## [[INLINE, BLOCK]]
