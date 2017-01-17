@@ -7,7 +7,7 @@
 
 ### 실습예제
 * 하이미디어 컴퓨터학원 메뉴단 만들기
-[하이미디어 컴퓨터학원](http://himedia.co.kr/main/main.asp)
+* [하이미디어 컴퓨터학원](http://himedia.co.kr/main/main.asp)
 
 ```
 <html>
