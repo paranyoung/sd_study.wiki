@@ -29,4 +29,4 @@ ul>li*10
 
 ## [[INPUT]]
 
-## [[A HREF]]
+## [[LINK]]
