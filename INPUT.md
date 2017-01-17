@@ -84,12 +84,15 @@
       <tr>
         <th><label for="gen">성별</label></th>
         <td>
-          <input type="radio" name="gender" value="man"id="gen"><label for="gen">남 </label>
-          <input type="radio" name="gender" value="femail"id="gen"><label for="gen">여</label></td>
+          <input type="radio" name="gender" value="man"id="gen">
+          <label for="gen">남 </label>
+          <input type="radio" name="gender" value="femail"id="gen">
+          <label for="gen">여</label></td>
       </tr>
       <tr>
         <th><label for="user">아이디</label></th>
-        <td><input type="text" name="username" id="user"><input type="button" name="" value="중복확인"></td>
+        <td><input type="text" name="username" id="user">
+            <input type="button" name="" value="중복확인"></td>
       </tr>
       <tr>
         <th><label for="pw">비밀번호</label></th>
@@ -101,7 +104,8 @@
       </tr>
       <tr>
         <th><label for="addre">주소</label></th>
-        <td><input type="text" name="address" id="addre" ><label for="addre"></label>@<input type="text" name="address"><label for="addre"></label>
+        <td><input type="text" name="address" id="addre" ><label for="addre">
+            </label>@<input type="text" name="address"><label for="addre"></label>
           <select>
             <option>daum.net</option>
             <option>gmail.com</option>
@@ -116,11 +120,14 @@
             <option>SKT</option>
             <option>KT</option>
             <option>기타</option>
-          </select> <input type="text" name="number1" id="num" ><label for="num"></label><input name="number2" type="text"id="num"><label for="num"></label></td>
+          </select> <input type="text" name="number1" id="num" ><label for="num">
+                    </label><input name="number2" type="text"id="num"><label for="num"></label></td>
         </tr>
         <tr>
           <th><label for="ho">취미</label></th>
-          <td><input type="checkbox" name="hobby" id=ho><label for="ho">여행</label> <input type="checkbox" name="bobby" id="ho"><label for="ho">쇼핑</label> <input type="checkbox" name="hobby"id="ho">
+          <td><input type="checkbox" name="hobby" id=ho><label for="ho">여행</label> 
+          <input type="checkbox" name="bobby" id="ho"><label for="ho">쇼핑</label> 
+          <input type="checkbox" name="hobby"id="ho">
             <label for="ho">게임</label>
             <input type="checkbox" name="hobby"id="ho"><label for="ho">기타</label></td>
         </tr>
