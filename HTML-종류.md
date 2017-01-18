@@ -1,4 +1,4 @@
-### HTML 100% -> 95% javascript -> 5% Element
+### HTML5 : 100% -> 95% javascript -> 5% Element
 * 캔버스
 * 지오로케이션
 * 로컬스토리지
