@@ -1,3 +1,6 @@
+* ul, li의 리스트 태그만 넣는다.
+* Table 안에는 테이블 태그만 넣어야 함 (th, tr, td, thead, tbody, tfoot 등은 넣지 않는다.)
+
 ###  P
 단락. Paragraphs
 ```
