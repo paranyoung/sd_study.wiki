@@ -29,6 +29,7 @@
 * Atom 내에 설치파일
  * Emment
  * Open it prowser
+ * platformio-ide-terminal : Ctrl + `(물결무늬) : 터미널창이 열림. git과 동일한 명령어 사용.
 
 ###  파이어폭스
 heding map 설치해보기 : 제목구조의 소스를 보여줌.
