@@ -43,6 +43,6 @@ width:auto 부모만큼의 의미. (박스의 부모는, 바디)
 ```
 
 ### margin, padding
-박스이미지![박스이미지](https://cdn.filepicker.io/api/file/4XNqriWaTAqdsIo7hIWq)
-박스이미지2![박스이미지2](https://www.evernote.com/shard/s668/res/340d0370-d40d-4127-b96c-dbb2aa68ae53)
+![박스이미지](https://cdn.filepicker.io/api/file/4XNqriWaTAqdsIo7hIWq)
+![박스이미지2](https://www.evernote.com/shard/s668/res/340d0370-d40d-4127-b96c-dbb2aa68ae53)
 
