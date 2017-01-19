@@ -23,4 +23,4 @@ Welcome to the sd_study wiki!
 * [[작성방식]]
 * [[박스모델]]
 * [[CLASS]]
-* [[태그]]
+* [[Auto]]
