@@ -45,15 +45,22 @@ width:auto 부모만큼의 의미. (박스의 부모는, 바디)
 ### margin, padding
 * margin : border의 바깥영역
 * padding : border의 안쪽영역
+
 ![박스이미지](https://cdn.filepicker.io/api/file/4XNqriWaTAqdsIo7hIWq)
+
 ![박스이미지2](https://www.evernote.com/shard/s668/res/340d0370-d40d-4127-b96c-dbb2aa68ae53)
+
 * 속성값이 2개일경우, 마주보는 값과 동일하게 작성된다.
 * top=bottom, left=right
 * 모든값은 시계방향으로 작성된다.
 * margin값이 4개일때
+
 ![마진값4개](https://www.evernote.com/shard/s668/res/8d5e6709-81a3-47ca-87a4-c9d4ab954c91)
+
 * margin값이 2개일때
+
 ![마진값2개](https://www.evernote.com/shard/s668/res/1e10e015-f3ae-47af-a0da-06eaf4bfff7a)
+
 * width:100px margin: 0, auto - 네모값이 그대로 여백이 변함
 ```
 box{border:1px #f00 solid; width:auto; height:100px; margin:0 100px;}
